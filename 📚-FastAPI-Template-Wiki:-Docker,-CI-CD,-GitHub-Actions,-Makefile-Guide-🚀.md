@@ -1,5 +1,3 @@
-# 📚 FastAPI Template Wiki: Docker, CI/CD, GitHub Actions, Makefile Guide 🚀
-
 ## Introduction
 Welcome to the official documentation for our project! This wiki is designed to help you understand our Python FastAPI template and guide you through setting up, deploying, and managing your projects with all the implemented features seamlessly.
 
