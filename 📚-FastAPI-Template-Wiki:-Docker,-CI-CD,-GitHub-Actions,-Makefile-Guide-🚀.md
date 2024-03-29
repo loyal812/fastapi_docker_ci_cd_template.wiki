@@ -30,4 +30,4 @@ Welcome to the official documentation for our project! This wiki is designed to 
 - Links to relevant documentation.
 - References for tools and technologies used in the project.
   
-Feel free to expand on each section and customize the content to better suit the specifics of your project! 🚀📚
+<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg">
